@@ -87,7 +87,7 @@ const firstVisit = document.querySelector('#video-visita-1');
 if ('IntersectionObserver' in window) {
     const visitObserver = new IntersectionObserver(([entry], observer) => {
         if (!entry.isIntersecting || entry.intersectionRatio < 0.5) return;
-        firstVisit.src = firstVisit.dataset.src + '&autoplay=1&mute=1';
+        firstVisit.src = firstVisit.dataset.src + '&autoplay=1&mute=0';
         observer.disconnect();
     }, { threshold: 0.5 });
     visitObserver.observe(firstVisit);
